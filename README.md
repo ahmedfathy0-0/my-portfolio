@@ -1,37 +1,26 @@
-# 🚀 Ahmed Fathy's Portfolio
+# Ahmed Fathy's portfolio
 
-Welcome to my personal portfolio website! 🎉 This is a showcase of my skills, projects, and experience as a web developer. I specialize in building modern, responsive websites and applications using technologies like React, JavaScript, and more. 💻
+My portfolio as a computer engineer: projects, experience, skills and a contact form.
+It's built with React, strict TypeScript and Vite.
 
-## 🌐 Website
+Live site: https://ahmed-portfolio-swart-kappa.vercel.app/
 
-You can visit my portfolio by clicking the link below:
+## Run it
 
-[Ahmed Fathy's Portfolio](https://ahmed-portfolio-swart-kappa.vercel.app/)
+```bash
+npm install
+npm run dev
+```
 
-## ✨ Features
+| Command | What it does |
+|---|---|
+| `npm run build` | Type-checks, then builds to `dist/` |
+| `npm test` | Runs the tests |
+| `npm run lint` | Runs ESLint |
 
-- **🛠️ Skills Section**: A detailed overview of my technical skills, including web development, app development, game development, and logic & circuit design.
-- **📂 Projects**: A collection of the most notable projects I’ve worked on, complete with descriptions, images, and links to live demos and code repositories.
-- **📱 Responsive Design**: My portfolio is fully responsive, ensuring an optimal experience on any device.
+## Update the content
 
-## 🛠️ Technologies Used
-
-- **⚛️ React**: For building the UI components and managing the state of the application.
-- **🎨 React Bootstrap**: For styling and layout.
-- **☁️ Vercel**: For deployment.
-- **🖥️ JavaScript (ES6)**: The primary scripting language.
-- **💅 CSS**: For styling and animation.
-
-## 🚧 Future Enhancements
-
-I plan to continuously update the portfolio with more projects, blog posts, and additional features such as:
-
-- **🛠️ Interactive demos** of projects.
-- **📄 Downloadable resume** option.
-- **🎓 More details** about my experiences and certifications.
-
-## 📞 Contact
-
-If you’d like to get in touch or collaborate on a project, feel free to contact me via email or through the social media links provided on the website.
-
-Thank you for visiting! 😊
+- `src/data/projects.ts`: projects. Put images in `src/assets/projects/` as WebP.
+- `src/data/experience.ts`: experience, education and the career timeline.
+- `src/data/profile.ts`: links, CVs and skills.
+- `public/`: CV PDFs.

@@ -1,14 +1,24 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ahmed Porfolio</title>
-    <link rel="icon" href="/logo.png" type="image/png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ahmed Fathy, computer engineer</title>
+    <meta name="description" content="Computer engineer at Cairo University working across digital design, embedded systems, graphics and web platforms." />
+    <meta property="og:title" content="Ahmed Fathy, computer engineer" />
+    <meta property="og:description" content="Digital design, embedded systems, graphics and web platforms." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#070c1b" />
+    <script>
+      document.documentElement.dataset.theme = 'dark'
+      try {
+        if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light'
+      } catch {}
+    </script>
   </head>
   <body>
     <div id="root"></div>
-
-    <script type="module" src="/src/index.jsx"></script>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
